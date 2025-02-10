@@ -30,7 +30,7 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 Las imágenes usadas en la documentación de cada prácticas se situarán en la carpeta wiki que se creará dentro de cada práctica.
 ## Contenido
 * [Equipo](https://github.com/yamoreno2021/LTAW-Practicas/wiki#equipo)
-** [Hardware](https://github.com/yamoreno2021/LTAW-Practicas/wiki#hardware)
+* *  [Hardware](https://github.com/yamoreno2021/LTAW-Practicas/wiki#hardware)
 ## Equipo
 ### Hardware
 * Placa base: [MSI PRO B650-S WIFI](https://www.pccomponentes.com/msi-pro-b650-s-wifi?srsltid=AfmBOoo_2l-3WctV3ad6wQ6nputQriki8HdS53INdTnOItGP3EsTkGaU)
