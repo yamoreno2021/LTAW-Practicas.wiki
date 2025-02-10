@@ -28,9 +28,10 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 * Al menos una tabla
 
 Las imágenes usadas en la documentación de cada prácticas se situarán en la carpeta wiki que se creará dentro de cada práctica.
-
+## Contenido
+* [Equipo](https://github.com/yamoreno2021/LTAW-Practicas/wiki#equipo)
 # Equipo
-## Hardware
+### Hardware
 * Placa base: [MSI PRO B650-S WIFI](https://www.pccomponentes.com/msi-pro-b650-s-wifi?srsltid=AfmBOoo_2l-3WctV3ad6wQ6nputQriki8HdS53INdTnOItGP3EsTkGaU)
 * Procesador: [Ryzen 5 7600x](https://www.pccomponentes.com/amd-ryzen-5-7600x-47-ghz-box-sin-ventilador?srsltid=AfmBOopZ2bfEGTftk19xM3V9Al_fifBxFr1KE_oT8kxodE97q-krHWR8)
 * Tarjeta Gráfica: [Gigabyte GeForce RTX 3060 GAMING OC](https://www.pccomponentes.com/gigabyte-geforce-rtx-3060-gaming-oc-12gb-gddr6-rev-20)
