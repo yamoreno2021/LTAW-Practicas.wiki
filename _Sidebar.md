@@ -1,4 +1,4 @@
-[Página Principal](https://github.com/yamoreno2021/LTAW-Practicas/wiki)
+#[Página Principal](https://github.com/yamoreno2021/LTAW-Practicas/wiki)
 
 # ÍNDICE DE PRÁCTICAS
 
