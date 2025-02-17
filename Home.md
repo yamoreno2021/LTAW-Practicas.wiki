@@ -11,7 +11,7 @@ Poner texto en **negrita**
 Crea la wiki asociada a tu repositorio LTAW-Practicas. La página principal de esta wiki deberá contener la siguiente información, divida en apartados independientes:
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
-* Índice de contenido: Enlaces a las diferentes secciones de la página principal
+* ~~Índice de contenido: Enlaces a las diferentes secciones de la página principal~~
 * Breve CV sobre ti (no pongas datos personales), pero sí puedes poner enlaces a tus redes sociales u otras páginas personales
 * ~~Descripción técnica del equipo que estás usando para la realización de las prácticas: Hardware, S.O, periféricos...~~
 * Panel lateral índice, desde el que se irán poniendo los enlaces a las documentaciones de las prácticas
