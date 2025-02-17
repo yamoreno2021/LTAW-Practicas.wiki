@@ -30,7 +30,9 @@ La wiki se hará usando Markdown. La página principal deberá incluir los sigui
 Las imágenes usadas en la documentación de cada prácticas se situarán en la carpeta wiki que se creará dentro de cada práctica.
 ## Contenido
 * [Equipo](https://github.com/yamoreno2021/LTAW-Practicas/wiki#equipo)
+  *  [Sistema Operativo](https://github.com/yamoreno2021/LTAW-Practicas/wiki#hardware)
   *  [Hardware](https://github.com/yamoreno2021/LTAW-Practicas/wiki#hardware)
+  *  [Periféricos](https://github.com/yamoreno2021/LTAW-Practicas/wiki#periféricos)
 ## Equipo
 ### Sistema Operativo
 * Windows 10
