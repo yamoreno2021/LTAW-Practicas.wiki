@@ -128,7 +128,7 @@ node tienda.js
 * Acceder a:
 
 ```
-http://localhost:8007
+http://localhost:8001
 ```
 
 ### Registro y Login
