@@ -26,9 +26,6 @@ LTAW-Practicas/P3/
 ├── package.json
 ```
 
-## Comandos Disponibles
-
-
 ## Explicación del Código
 
 ### Estructura General
