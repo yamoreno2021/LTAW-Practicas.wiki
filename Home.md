@@ -5,7 +5,7 @@
 ## Bienvenido
 Esta es la **wiki principal** del repositorio `LTAW-Practicas`, creada para documentar cada una de las prácticas del curso de Laboratorio de Tecnología Avanzada Web (LTAW).
 
-![intro gif](https://github.com/yamoreno2021/LTAW-Practicas/blob/main/P0/Ejercicio2-img1.gif)
+![intro gif](https://github.com/yamoreno2021/LTAW-Practicas/blob/main/P0/Bienvenida.gif)
 
 ---
 
