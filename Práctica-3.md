@@ -1,1 +1,57 @@
-# Práctica 3
+
+# Práctica 3 – Aplicación Web de Chat
+
+## Descripción General
+
+Esta aplicación permite a varios usuarios comunicarse en tiempo real desde sus navegadores. El servidor gestiona conexiones, usuarios y mensajes. La interfaz de usuario web se sirve mediante Express y se comunica con el servidor a través de Socket.IO.
+
+## Tecnologías Utilizadas
+
+- **Node.js** – Motor del servidor
+- **Express** – Servir archivos estáticos y la página web
+- **Socket.IO** – Comunicación en tiempo real con WebSockets
+- **HTML/CSS/JS** – Interfaz del cliente
+
+## Estructura del Proyecto
+
+```
+LTAW-Practicas/P3/
+├── public/
+│ ├── client.html # Interfaz del cliente
+│ ├── client.js # Lógica JS cliente
+│ └── styles.css # Estilos del chat
+│ └── send.png # Botón de envio
+│ └── discord.ico # Icono de discord
+├── webChat.js # Servidor con Express + Socket.IO
+├── package.json
+```
+
+## Comandos Disponibles
+
+```
+/help    – Muestra todos los comandos disponibles
+/list    – Muestra los usuarios conectados
+/hello   – Saludo del servidor
+/date    – Fecha y hora actuales
+/nick <nombre> – Cambia tu nombre
+/ping    – Mide la latencia con el servidor
+/clear   – Limpia tu pantalla actual
+```
+
+## Mejoras Aplicadas
+
+- ✅ Nicknames personalizados
+- ✅ Comandos disponibles desde cualquier chat
+- ✅ Estado de escritura
+- ✅ Mensajes privados con formato `[Privado] [Emisor → Receptor]: mensaje`
+- ✅ Muestra de latencia (/ping)
+- ✅ Limpieza de chat local (/clear)
+
+## Cómo Ejecutar
+
+```bash
+npm install
+node webChat.js
+```
+
+Luego acceder desde el navegador a: `http://localhost:8080` o con la IP local si se desea conectar desde otra máquina.
