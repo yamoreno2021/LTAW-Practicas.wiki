@@ -43,7 +43,7 @@ LTAW-Practicas/P3/
 - ✅ Nicknames personalizados
 - ✅ Comandos disponibles desde cualquier chat
 - ✅ Estado de escritura
-- ✅ Mensajes privados con formato `[Privado] [Emisor → Receptor]: mensaje`
+- ✅ Mensajes privados con formato `[Privado] [Emisor → Receptor]: mensaje` solo dando click a otro usuario
 - ✅ Muestra de latencia (/ping)
 - ✅ Limpieza de chat local (/clear)
 
@@ -55,3 +55,12 @@ node webChat.js
 ```
 
 Luego acceder desde el navegador a: `http://localhost:8080` o con la IP local si se desea conectar desde otra máquina.
+
+## Manual de Usuario
+* Se te asigna un nombre automático como Usuario-XXXX
+
+* Puedes cambiar tu nombre con /nick NombreNuevo
+
+* Usa /help para ver los comandos
+
+* Al darle click al nombre de otro usuario puedes escribirle de manera privada
