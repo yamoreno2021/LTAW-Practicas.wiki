@@ -43,7 +43,7 @@ P2/
 
 ## Detalles del Servidor (tienda.js)
 
-* Escucha en el puerto `8007`
+* Escucha en el puerto `8001`
 * Soporta rutas para login, registro, carrito, búsqueda y finalizar compra
 * Cookies para guardar usuario logueado y contenido del carrito
 * La información del sistema está centralizada en `tienda.json`
