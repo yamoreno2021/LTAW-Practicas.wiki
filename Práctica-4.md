@@ -19,6 +19,9 @@ LTAW-Practicas/P4/
 ├── public/
 │   ├── client.html
 │   └── client.js
+│   └── styles.css
+│   └── send.png
+│   └── discord.ico
 ├── index.html
 ├── index.js
 ├── styleGUI.css
