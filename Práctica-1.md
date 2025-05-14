@@ -33,7 +33,7 @@ P1/
 
 ## tienda.js (Servidor Web)
 
-* Escucha en el puerto `8003`
+* Escucha en el puerto `8001`
 * Usa `http.createServer()` y `fs.readFile()` para servir archivos HTML, CSS, JS, imágenes y recursos
 * Imprime por consola detalles de la solicitud y la respuesta (debugging)
 * **Ruta especial `/ls`**: Genera HTML en tiempo real con el listado de todos los archivos de la carpeta principal y subcarpetas `img/` e `icons/`
@@ -107,7 +107,7 @@ node tienda.js
 * Abrir el navegador en:
 
 ```
-http://localhost:8003
+http://localhost:8001
 ```
 
 ## Uso
@@ -125,7 +125,7 @@ http://localhost:8003
 
 ### Ruta Oculta
 
-* Visitar `http://localhost:8003/ls` para ver todos los archivos servidos
+* Visitar `http://localhost:8001/ls` para ver todos los archivos servidos
 
 ### Error
 
